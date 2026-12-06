@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://portalsforbusinesses.com/sitemap.xml
+Sitemap: https://saltwatermediaco.com/sitemap.xml
